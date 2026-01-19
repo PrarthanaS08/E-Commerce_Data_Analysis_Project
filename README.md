@@ -357,5 +357,3 @@ End-to-end E-Commerce data analysis on the Online Retail dataset using Python, P
 **Task 129:** Export the pivot table from Task 100 to Excel.
 
 **Task 130:** Create a text file documenting all the insights you discovered from this analysis.
-
----
